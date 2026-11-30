@@ -1,13 +1,13 @@
 Product,Predicted Waste,Loss,Explanation,Generated,Target Date
-ChestnutPanBread ($7.50),0,$0,"Similar cool, rainy weather previously saw no waste | Even with busy store activity on such days, no product was left over | No special discounts planned that would increase sales",2026-11-29 11:59:40,2026-11-30
-ChocoCreamDonut ($4.50),3,$14,Similar past rainy day had leftover items | No buy-one-get-one deal running | Initial rain might slow customer traffic,2026-11-29 11:59:40,2026-11-30
-UbeCreamDonut ($4.50),2,$9,School is in session today | Rainy weather makes for slow foot traffic | No promotions running on this item,2026-11-29 11:59:40,2026-11-30
-PlusMilkRoll ($6.50),0,$0,"No buy-one-get-one promotion | School is in session, typically quieter | Rainy weather often slows sales",2026-11-29 11:59:40,2026-11-30
-MontBlancPastry ($6.00),0,$0,Similar rainy school days had zero waste | Cool weather historically sold out this item | Morning rain likely means slow foot traffic,2026-11-29 11:59:40,2026-11-30
-ButterCreamBread ($7.50),0,$0,"School is in session, typically means fewer sales | No bakery promotions will be active tomorrow | Rainy forecast often leads to lighter foot traffic",2026-11-29 11:59:40,2026-11-30
-MorningBread ($6.75),0,$0,"School is in session, which helps sales | Rainy start similar to past zero waste days | No buy-one-get-one promotion is happening",2026-11-29 11:59:40,2026-11-30
-ChocoFilledCookie ($3.25),10,$32,"Moderate rain expected at open, likely suppressing traffic | Past rainy, slow days had high leftover count | No buy-one-get-one deals to move product",2026-11-29 11:59:40,2026-11-30
-StrawberrySoftBread ($4.25),0,$0,Rainy weather implies slower store traffic | No deals are active for this product | Similar regular school days showed low waste,2026-11-29 11:59:40,2026-11-30
-JalapenoCheeseCroissant ($4.25),0,$0,School is in session; this usually means low waste | Past rainy days ended with no leftovers | There are no special deals running,2026-11-29 11:59:40,2026-11-30
-CurryCroquette ($3.50),1,$4,"Cooler, rainy weather is similar to a day with no leftovers | School is in session and foot traffic likely lower | No special store deal running",2026-11-29 11:59:40,2026-11-30
-MangoCreamDonut ($4.50),0,$0,"School is in session, similar to past days with no waste | No promotion running, which usually clears inventory | Cooler weather days previously had no leftovers",2026-11-29 11:59:40,2026-11-30
+ChestnutPanBread ($7.50),0,$0,Similar Tuesdays with school sold out completely | No store promotion to reduce sales today | This bread rarely has leftovers on most days,2026-11-30 16:17:25,2026-12-01
+ChocoCreamDonut ($4.50),0,$0,"School is in session, which often means steady sales | No buy-one-get-one deals are active for tomorrow | Similar non-rainy weekdays previously sold out",2026-11-30 16:17:25,2026-12-01
+UbeCreamDonut ($4.50),3,$14,Prior Tuesday sales often leave items | No special discount offers | Cooler weather could mean fewer walk-ins,2026-11-30 16:17:25,2026-12-01
+PlusMilkRoll ($6.50),0,$0,School is in session | No promotions are active | Similar past Tuesdays sold out,2026-11-30 16:17:25,2026-12-01
+MontBlancPastry ($6.00),0,$0,Similar Tuesdays with school sold out | Past cold day also sold out | No special deals running,2026-11-30 16:17:25,2026-12-01
+ButterCreamBread ($7.50),0,$0,"School is in session, usually sells out | No special deals, so normal demand | Past Tuesdays showed no leftovers",2026-11-30 16:17:25,2026-12-01
+MorningBread ($6.75),1,$7,School is in session | Colder weather likely means slower shop traffic | Similar quiet days had one bread left over,2026-11-30 16:17:25,2026-12-01
+ChocoFilledCookie ($3.25),2,$6,Regular school day on a Tuesday | No special deals today | Similar low foot traffic had 2 leftovers,2026-11-30 16:17:25,2026-12-01
+StrawberrySoftBread ($4.25),13,$55,"Tuesday with school in session and no deals matched past sales | Other similar day had very slow traffic, not expected tomorrow | Today's colder temperature is new, past data was warmer",2026-11-30 16:17:25,2026-12-01
+JalapenoCheeseCroissant ($4.25),1,$4,This item's waste is often unpredictable | Very cold weather might deter customers | Some past slow days left a few items,2026-11-30 16:17:25,2026-12-01
+CurryCroquette ($3.50),0,$0,Tuesdays with students in school sold out | Comparable days often had low store traffic | No special promotion for croquettes today,2026-11-30 16:17:25,2026-12-01
+MangoCreamDonut ($4.50),8,$36,"Very cold weather likely hurt sales of this specific item | Past Tuesdays on school days had no waste, but were much warmer | Similar very low customer traffic on a school day caused high waste",2026-11-30 16:17:25,2026-12-01
