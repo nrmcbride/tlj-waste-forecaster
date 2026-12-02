@@ -1,13 +1,13 @@
 Product,Predicted Waste,Loss,Explanation,Generated,Target Date
-ChestnutPanBread ($7.50),0,$0,Similar Tuesdays with school sold out completely | No store promotion to reduce sales today | This bread rarely has leftovers on most days,2026-11-30 16:17:25,2026-12-01
-ChocoCreamDonut ($4.50),0,$0,"School is in session, which often means steady sales | No buy-one-get-one deals are active for tomorrow | Similar non-rainy weekdays previously sold out",2026-11-30 16:17:25,2026-12-01
-UbeCreamDonut ($4.50),3,$14,Prior Tuesday sales often leave items | No special discount offers | Cooler weather could mean fewer walk-ins,2026-11-30 16:17:25,2026-12-01
-PlusMilkRoll ($6.50),0,$0,School is in session | No promotions are active | Similar past Tuesdays sold out,2026-11-30 16:17:25,2026-12-01
-MontBlancPastry ($6.00),0,$0,Similar Tuesdays with school sold out | Past cold day also sold out | No special deals running,2026-11-30 16:17:25,2026-12-01
-ButterCreamBread ($7.50),0,$0,"School is in session, usually sells out | No special deals, so normal demand | Past Tuesdays showed no leftovers",2026-11-30 16:17:25,2026-12-01
-MorningBread ($6.75),1,$7,School is in session | Colder weather likely means slower shop traffic | Similar quiet days had one bread left over,2026-11-30 16:17:25,2026-12-01
-ChocoFilledCookie ($3.25),2,$6,Regular school day on a Tuesday | No special deals today | Similar low foot traffic had 2 leftovers,2026-11-30 16:17:25,2026-12-01
-StrawberrySoftBread ($4.25),13,$55,"Tuesday with school in session and no deals matched past sales | Other similar day had very slow traffic, not expected tomorrow | Today's colder temperature is new, past data was warmer",2026-11-30 16:17:25,2026-12-01
-JalapenoCheeseCroissant ($4.25),1,$4,This item's waste is often unpredictable | Very cold weather might deter customers | Some past slow days left a few items,2026-11-30 16:17:25,2026-12-01
-CurryCroquette ($3.50),0,$0,Tuesdays with students in school sold out | Comparable days often had low store traffic | No special promotion for croquettes today,2026-11-30 16:17:25,2026-12-01
-MangoCreamDonut ($4.50),8,$36,"Very cold weather likely hurt sales of this specific item | Past Tuesdays on school days had no waste, but were much warmer | Similar very low customer traffic on a school day caused high waste",2026-11-30 16:17:25,2026-12-01
+ChestnutPanBread ($7.50),2,$15,School is in session | Similar Thursdays had two left over | No special promotions running today,2026-12-02 00:40:14,2026-12-03
+ChocoCreamDonut ($4.50),0,$0,School is in session with typical foot traffic | Similar cool days usually sell out completely | No promotional deals running to clear stock,2026-12-02 00:40:14,2026-12-03
+UbeCreamDonut ($4.50),2,$9,School is in session with typical foot traffic | Similar Tuesdays without promotions had a few leftovers | Mild weather usually leaves a small surplus at closing,2026-12-02 00:40:14,2026-12-03
+PlusMilkRoll ($6.50),0,$0,School is in session with steady traffic | Similar mild days usually sell out completely | No promotions running to clear extra inventory,2026-12-02 00:40:14,2026-12-03
+MontBlancPastry ($6.00),2,$12,School is in session with typical foot traffic | Similar regular school days had a couple leftover | No promotional deals running to clear out stock,2026-12-02 00:40:14,2026-12-03
+ButterCreamBread ($7.50),0,$0,"School is in session, which helps drive steady daily foot traffic | Similar mild December weather always sells out completely | No discount deals running to clear out remaining stock",2026-12-02 00:40:14,2026-12-03
+MorningBread ($6.75),1,$7,School is in session with steady traffic | Similar mild Thursdays had just one leftover | No promotional deals are running today,2026-12-02 00:40:14,2026-12-03
+ChocoFilledCookie ($3.25),0,$0,School is in session so normal foot traffic | Similar regular days usually sell out completely without extra stock | No special promotion running to help push extra inventory,2026-12-02 00:40:14,2026-12-03
+StrawberrySoftBread ($4.25),3,$13,School is in session with normal crowds | Similar mild December weather brings steady afternoon shoppers | No discount promotion running to clear out shelf stock,2026-12-02 00:40:14,2026-12-03
+JalapenoCheeseCroissant ($4.25),0,$0,"School is in session, which helps steady the afternoon foot traffic | Normal chilly December weather keeps people moving quickly inside H Mart | No special promo running, so inventory should clear out naturally without extra waste",2026-12-02 00:40:14,2026-12-03
+CurryCroquette ($3.50),0,$0,"School is in session, which usually keeps sales steady | Cool December weather keeps foot traffic lower than summer | No promotional deals are running to clear out stock",2026-12-02 00:40:14,2026-12-03
+MangoCreamDonut ($4.50),0,$0,"School is in session, so foot traffic should be typical | Past days with similar weather left zero surplus | No special promotions are planned to skew demand",2026-12-02 00:40:14,2026-12-03
