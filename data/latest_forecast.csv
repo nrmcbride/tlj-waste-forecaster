@@ -1,13 +1,13 @@
 Product,Predicted Waste,Loss,Explanation,Generated,Target Date
-ChestnutPanBread ($7.50),1,$8,Weekend foot traffic is usually moderate | Light rain slows down afternoon walk-ins | Similar mild days left one loaf behind,2026-12-18 09:53:14,2026-12-19
-ChocoCreamDonut ($4.50),2,$9,Weekend with cold rainy weather | Similar quiet Saturday shifts left a couple donuts | No discount deals running to clear out stock,2026-12-18 09:53:14,2026-12-19
-UbeCreamDonut ($4.50),0,$0,"Weekend and school is out, so foot traffic is lower | Similar cold and rainy days saw zero leftovers | No discount promotion running to clear out stock",2026-12-18 09:53:14,2026-12-19
-PlusMilkRoll ($6.50),0,$0,Saturdays usually sell out completely with zero leftovers | Cold and rainy winter weather keeps foot traffic low | No leftover stock expected based on past weekend trends,2026-12-18 09:53:14,2026-12-19
-MontBlancPastry ($6.00),0,$0,Weekend and school is out | Historically sells out completely on normal weekends | No promotional deals running to clear stock,2026-12-18 09:53:14,2026-12-19
-ButterCreamBread ($7.50),0,$0,Past weekend shifts always sold out completely | Cold rainy weather slows down foot traffic | No leftover stock recorded on nearly all comparable days,2026-12-18 09:53:14,2026-12-19
-MorningBread ($6.75),0,$0,School is out for the weekend | Similar cold and rainy days sold completely out | No special promo running tonight,2026-12-18 09:53:14,2026-12-19
-ChocoFilledCookie ($3.25),2,$6,Saturdays usually have a few leftover cookies when it rains | Similar slow days left a couple behind | Weekend weather keeps foot traffic lower than usual,2026-12-18 09:53:14,2026-12-19
-StrawberrySoftBread ($4.25),1,$4,"Weekend foot traffic is usually slow | Cold, rainy weather keeps customers away | Similar low-traffic days had minimal leftover stock",2026-12-18 09:53:14,2026-12-19
-JalapenoCheeseCroissant ($4.25),0,$0,Weekends with cold rain usually sell completely out | No promotional deals running to clear out extra stock | Past weekend shifts show zero leftover waste on similar days,2026-12-18 09:53:14,2026-12-19
-CurryCroquette ($3.50),0,$0,Weekend foot traffic is usually slow | Similar cold and rainy days show zero waste | No promotional deals running to clear out stock,2026-12-18 09:53:14,2026-12-19
-MangoCreamDonut ($4.50),0,$0,Weekend weather is cold and rainy with low foot traffic | Past weekend shifts usually sell out completely with zero leftovers | No special promotions running to push extra sales near closing,2026-12-18 09:53:14,2026-12-19
+ChestnutPanBread ($7.50),0,$0,School is out for the weekend | Similar cold winter Sundays left nothing behind | No leftover stock expected based on past slow days,2026-12-19 09:00:40,2026-12-20
+ChocoCreamDonut ($4.50),0,$0,Clear Sunday with cold weather brings typical foot traffic | No promotion running to clear out extra stock | Past slow days usually sell out completely without waste,2026-12-19 09:00:40,2026-12-20
+UbeCreamDonut ($4.50),1,$4,School is out for the weekend | Similar cold winter days see very light leftover stock | No promotional deals running to clear out extra stock,2026-12-19 09:00:40,2026-12-20
+PlusMilkRoll ($6.50),0,$0,School is out for winter break so foot traffic is lower | Past Sundays with clear weather had zero leftover stock | No promotions are running tomorrow to shift extra inventory,2026-12-19 09:00:40,2026-12-20
+MontBlancPastry ($6.00),0,$0,Weekend foot traffic is usually steady | Cold winter weather slows down sweet pastry sales | No promotional deals running to clear out stock,2026-12-19 09:00:40,2026-12-20
+ButterCreamBread ($7.50),0,$0,School is out for the winter weekend | Past comparable days sold out completely with zero waste | Clear skies and normal foot traffic prevent leftovers,2026-12-19 09:00:40,2026-12-20
+MorningBread ($6.75),0,$0,School is out and foot traffic is light | Similar weekend shifts had zero leftovers | No discount promotion is running tomorrow,2026-12-19 09:00:40,2026-12-20
+ChocoFilledCookie ($3.25),0,$0,School is out for the weekend | Similar quiet days usually sold out completely | No promotions running to clear stock,2026-12-19 09:00:40,2026-12-20
+StrawberrySoftBread ($4.25),1,$4,"School is out for winter break, lowering afternoon student traffic | Clear weekend weather keeps customer turnout steady near closing | No evening promo deals running to clear out extra stock",2026-12-19 09:00:40,2026-12-20
+JalapenoCheeseCroissant ($4.25),0,$0,Clear cold winter weather usually keeps foot traffic light | Past slow days without promos sold out completely | No leftover stock expected on this Sunday shift,2026-12-19 09:00:40,2026-12-20
+CurryCroquette ($3.50),0,$0,"School is out for the weekend | Similar clear, chilly winter days had zero leftover waste | No special promotions running to clear out stock",2026-12-19 09:00:40,2026-12-20
+MangoCreamDonut ($4.50),0,$0,Weekend with clear skies usually clears inventory | Past Sundays with similar weather had zero waste | No special promotions running to push extra sales,2026-12-19 09:00:40,2026-12-20
