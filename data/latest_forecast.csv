@@ -1,13 +1,13 @@
 Product,Predicted Waste,Loss,Explanation,Generated,Target Date
-ChestnutPanBread ($7.50),2,$15,School is out for holiday break | Similar winter days show leftover stock | No promotional deals running to clear shelves,2026-12-30 11:22:43,2026-12-31
-ChocoCreamDonut ($4.50),0,$0,School is out for the holiday break | Freezing cold winter weather keeps foot traffic very low | No promotional deals running to clear out extra stock,2026-12-30 11:22:43,2026-12-31
-UbeCreamDonut ($4.50),1,$4,School is out for holiday break with quieter foot traffic | Similar cool days with no promos left a few extras | No special sales deals running to clear out stock,2026-12-30 11:22:43,2026-12-31
-PlusMilkRoll ($6.50),0,$0,School is out for holiday break | Clear and very cold winter weather slows evening traffic | No discount promotions running to clear inventory,2026-12-30 11:22:43,2026-12-31
-MontBlancPastry ($6.00),0,$0,School is out with freezing temperatures | Similar calm winter days leave zero leftovers | No discount promotion is scheduled for tonight,2026-12-30 11:22:43,2026-12-31
-ButterCreamBread ($7.50),0,$0,School is out for holiday break | Freezing winter weather usually slows foot traffic | Zero historical waste on non-promo days,2026-12-30 11:22:43,2026-12-31
-MorningBread ($6.75),1,$7,School is out for holiday break | Freezing winter weather keeps foot traffic very low | No promotional discount running to clear inventory,2026-12-30 11:22:43,2026-12-31
-ChocoFilledCookie ($3.25),2,$6,School is out for winter break | Similar winter days show moderate leftover stock | No promotional deals are scheduled to clear inventory,2026-12-30 11:22:43,2026-12-31
-StrawberrySoftBread ($4.25),2,$8,School is out for holiday break | Clear skies and freezing morning temperatures slow foot traffic | No promotion running to clear inventory,2026-12-30 11:22:43,2026-12-31
-JalapenoCheeseCroissant ($4.25),0,$0,School is out for holiday break with low foot traffic | Similar cold winter days left no leftover stock | No promotional deals running to clear out extra inventory,2026-12-30 11:22:43,2026-12-31
-CurryCroquette ($3.50),0,$0,School is out for winter break | Clear cold weather typically keeps foot traffic slow | No special promotion running to clear out stock,2026-12-30 11:22:43,2026-12-31
-MangoCreamDonut ($4.50),0,$0,School is out for holiday break | Cold winter weather keeps foot traffic very low | No promotional deals running to clear out stock,2026-12-30 11:22:43,2026-12-31
+ChestnutPanBread ($7.50),0,$0,School is out for the holiday break | Winter temperatures keep foot traffic very quiet | Almost every recorded shift ends with zero waste,2026-12-31 11:15:49,2027-01-01
+ChocoCreamDonut ($4.50),0,$0,School is out for holiday break | Past similar days had zero leftovers | No discount promos running to clear stock,2026-12-31 11:15:49,2027-01-01
+UbeCreamDonut ($4.50),1,$4,School is out for the holiday break | Similar winter days show very low leftover counts | No promotional deals running to clear out stock,2026-12-31 11:15:49,2027-01-01
+PlusMilkRoll ($6.50),0,$0,School is out for holiday break with no students | Very cold winter day keeps foot traffic low | No special promotions running to push extra inventory,2026-12-31 11:15:49,2027-01-01
+MontBlancPastry ($6.00),0,$0,School is out for the holiday break | Similar winter days show zero leftovers | No promotional deals running to clear stock,2026-12-31 11:15:49,2027-01-01
+ButterCreamBread ($7.50),0,$0,School is out for holiday break | Freezing winter weather keeps foot traffic very low | No promotional deals running to clear out stock,2026-12-31 11:15:49,2027-01-01
+MorningBread ($6.75),1,$7,School is out for holiday break | Similar quiet winter days usually leave one leftover | No promotional deals are running today,2026-12-31 11:15:49,2027-01-01
+ChocoFilledCookie ($3.25),0,$0,School is out for holiday break | Similar cold winter days clear out completely | No special promo running to clear stock,2026-12-31 11:15:49,2027-01-01
+StrawberrySoftBread ($4.25),0,$0,School is out for holiday break | Winter weather keeps foot traffic very low | No promotional deals running to clear stock,2026-12-31 11:15:49,2027-01-01
+JalapenoCheeseCroissant ($4.25),0,$0,School is out for holiday break | Freezing morning temperatures usually slow down foot traffic | No promotion running to clear out extra stock,2026-12-31 11:15:49,2027-01-01
+CurryCroquette ($3.50),0,$0,School is out for holiday break | Similar cold winter days left zero extras | Quiet foot traffic typically sells out daily batches,2026-12-31 11:15:49,2027-01-01
+MangoCreamDonut ($4.50),0,$0,School is out for the holiday break | Freezing winter weather keeps foot traffic very low | No promotional deals running to clear out extra stock,2026-12-31 11:15:49,2027-01-01
